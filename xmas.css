@@ -1,0 +1,14 @@
+.all {
+    margin: 20px;
+}
+
+@media (min-width: 760px) {
+    .all {
+        margin: 40px;
+    }
+}
+@media (min-width: 980px) {
+    .all {
+        margin: 60px;
+    }
+}
